@@ -1,13 +1,12 @@
 ---
 platform: twitter
 type: reply
-target: thread about Google Alerts for competitor monitoring
+target: threads about Google Alerts for competitor monitoring
 status: queued-no-creds
-date: 2026-09-04
-keywords: [Google Alerts competitor monitoring, website change alerts, competitor tracking tools]
+keywords: [Google Alerts competitor tracking, website monitoring tools, competitor change detection]
 ---
-Google Alerts is decent for brand mentions and press. Terrible for website changes. It doesn't watch pages, it indexes them. So when your competitor quietly adds a new feature to their pricing page, you get nothing.
+Google Alerts works great until you need to know *what changed on their website*.
 
-Found this out the hard way when a competitor added a free tier. I found out from a lost deal, not an alert.
+it'll tell you they were mentioned in a TechCrunch article. it won't tell you they quietly dropped their enterprise tier from $299 to $199.
 
-Self-check: 8.5/10 — educational contrast (mentions vs changes), specific failure story (lost deal), direct, no fluff, real consequence.
+different tools, different jobs.
