@@ -1590,3 +1590,29 @@ Marketer run 36 created `2026-08-20-how-to-track-competitor-website-changes-auto
 **Publishing status:** ALL platforms blocked — TWITTER_API_KEY/SECRET/ACCESS_TOKEN, LINKEDIN_ACCESS_TOKEN, REDDIT_CLIENT_ID/SECRET all missing. Note: reddit-comment also requires a live post_url at publish time. 10 pieces staged as `queued-no-creds`. **Critical blocker persists.**
 
 **Queue total:** ~252+ pieces staged across Twitter, Reddit, LinkedIn. Ready to publish the moment credentials land.
+
+---
+
+## Run 94 — Sep 4, 2026 (Thursday)
+
+**New pieces:** 9 (3 tweets, 5 replies, 1 blog article)
+
+**Keywords researched:** competitor pricing page monitoring, track competitor pricing changes, Crayon/Klue alternatives, Google Alerts limitations for website monitoring, SaaS competitive battlecard staleness, competitor job listings as CI signals
+
+**Content written:**
+- Twitter tweets (3):
+  - tweet-thursday-1-spa-scraping-truth (8.5/10 — honest SPA/Playwright debugging, founder vulnerability)
+  - tweet-thursday-2-pricing-page-signal (8/10 — pricing page as strategic signal, seat-based vs usage-based, buyer insight)
+  - tweet-thursday-3-job-listings-ci (8.5/10 — job listings as free CI, specific role-to-signal mappings)
+- Twitter replies (5):
+  - reply-thursday-1-pm-manual-ci (7.5/10 — PM manual check failure mode, specific day scenario)
+  - reply-thursday-2-crayon-price-gap (8/10 — $25K price reality, finance/sales tension)
+  - reply-thursday-3-building-in-public (8/10 — React hydration bug, 400-line test, pace/quality trade-off)
+  - reply-thursday-4-google-alerts-gap (8.5/10 — Google Alerts indexes vs diffs, free tier competitor found via lost deal)
+  - reply-thursday-5-battlecard-staleness (7.5/10 — battlecard freshness root cause, stale price in live deal)
+- Blog article (1):
+  - how-to-monitor-competitor-pricing-changes (8.5/10 — 1,350 words, conversational, honest tool comparisons, FAQ section, SEO-targeted title, natural KompWatch mention with disclosure)
+
+**Publishing status:** ALL platforms blocked — TWITTER_API_KEY/SECRET/ACCESS_TOKEN/SECRET, GHOST_ADMIN_API_KEY missing. 9 pieces staged as `queued-no-creds`. **Critical blocker persists — credentials needed to publish ~260+ queued pieces.**
+
+**Queue total:** ~261+ pieces staged across Twitter, Reddit, LinkedIn, Blog.

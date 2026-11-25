@@ -1,13 +1,15 @@
 ---
 platform: twitter
 type: reply
-target: thread about sales team competitive battlecards
+target: thread about SaaS competitive battlecards and sales enablement
 status: queued-no-creds
-keywords: [battlecards, sales competitive intelligence, competitor tracking]
+date: 2026-09-04
+keywords: [competitive battlecard, sales battlecard outdated, competitor monitoring for sales]
 ---
+The battlecard problem isn't making them. It's keeping them current. Most I've seen are 6-12 months stale by the time sales uses them.
 
-Battlecards only work if they're maintained. And they only get maintained if someone's watching the competitors automatically.
+The competitor changed their enterprise tier 4 months ago. The battlecard still shows the old price. Sales is in a deal and quoting wrong numbers.
 
-The failure mode I see: a PM writes great battlecards in Q1, nobody updates them, reps are pitching against features that changed in March, it's now September.
+That's a sales process problem disguised as a content problem.
 
-The doc isn't the problem. The update workflow is.
+Self-check: 7.5/10 — identifies real root cause (freshness not creation), specific scenario (wrong price in deal), reframes the problem, no AI tells.
