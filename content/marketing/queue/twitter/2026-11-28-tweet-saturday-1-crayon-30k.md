@@ -1,7 +1,7 @@
 ---
 platform: twitter
 type: tweet
-status: queued-no-creds
+status: queued-vault-down
 date: 2026-11-28
 keywords: [Crayon alternative, competitor monitoring tool, competitor tracking software]
 ---
