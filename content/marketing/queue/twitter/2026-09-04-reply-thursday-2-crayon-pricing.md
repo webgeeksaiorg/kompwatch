@@ -1,11 +1,12 @@
 ---
 platform: twitter
 type: reply
-target: threads asking about Crayon pricing or Crayon alternatives
-status: ready
-score: 8.5/10
-keywords: [Crayon alternative, competitor intelligence affordable, Crayon pricing]
+target: threads complaining about Crayon/Klue pricing or complexity
+status: draft
+keywords: [Crayon alternative, affordable competitor intelligence, Klue alternative]
 ---
-Crayon is ~$25K/year minimum now. they're not really targeting your company — they're targeting the enterprise team that has a dedicated CI analyst and a $100K enablement budget.
+Yeah the enterprise CI tools are built for 50-person product teams with a dedicated analyst. If you don't have that, you're paying for a lot of stuff you won't use.
 
-if that's not you, you're paying for features you'll never use and onboarding you'll never finish. there are alternatives that just do the monitoring part for $49/mo.
+We're at $49/mo. No analyst required. Just paste the URLs you want to watch and go.
+
+Different market honestly — they're doing deep intel, we're doing "tell me when something changes."
