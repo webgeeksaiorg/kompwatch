@@ -1,10 +1,12 @@
 ---
 platform: twitter
 type: reply
-target: threads complaining about Google Alerts being useless for competitor tracking
-status: ready
-keywords: [Google Alerts competitor monitoring, website change detection vs Google Alerts]
+target: discussion about whether Google Alerts is enough for competitor monitoring
+status: draft
+keywords: [google alerts competitor, track competitor website, competitor monitoring tool]
 ---
-Google Alerts catches news mentions. It doesn't catch when a competitor quietly adds an enterprise tier, buries a price increase under a footnote, or swaps "Free trial" for "Contact Sales."
+Google Alerts works for press mentions. It doesn't work for website changes.
 
-Those are the changes that actually matter. And they happen on the website, not in press releases.
+Your competitor quietly updated their pricing page from "Contact us" to "$299/seat/mo"? Google Alerts missed it. It's not indexing page content changes in real time.
+
+That's the gap. HTML diffing on a cron job is what actually catches it.
